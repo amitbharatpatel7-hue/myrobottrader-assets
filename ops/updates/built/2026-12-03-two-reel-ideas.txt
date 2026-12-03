@@ -1,0 +1,28 @@
+TWO IDEAS FROM REELS. BOTH FAILED.
+
+You signed up to follow the My Robot Trader test. This is the first update.
+This week we tested two ideas from trading reels. As always, we wrote the pass mark down before each test ran.
+
+1. Buy a rising share when its momentum resets [Retired]
+It made money. But buying the same shares on random days made more, so the rule added nothing.
+
+2. Bet that an “exhausted” move comes back to the day’s average [Retired]
+The reel said it wins 83% of the time. In our test it won 26%, and it lost money even before trading costs.
+
+The count so far
+Seventeen ideas tested: twelve retired, four studies, and one still in test.
+
+What’s next [28 December]
+The one rule still standing gets its last check on 28 December. It runs once, on market data it has never seen.
+We’ll email you what it shows, pass or fail.
+
+Every idea and why it failed: https://myrobottrader.com/tested.html
+
+Amit, My Robot Trader
+
+Not financial advice. This is education about building and testing software. My Robot Trader is in testing on practice money and isn't for sale. Day trading is high risk and you can lose money quickly. What a system did in a test, ours included, says nothing about what it will do next.
+
+You're getting this because you signed up for updates at myrobottrader.com.
+Unsubscribe: {{UNSUB_URL}}
+
+My Robot Trader is a trading name of Night Shift Labs Ltd, registered in England and Wales, company number 17591971. hello@myrobottrader.com
