@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-03-two-reel-ideas",
+  "subject": "We tested two trading ideas from reels. Both failed.",
+  "eyebrow": "Test update · 3 December 2026",
+  "title": "Two ideas from reels. Both failed.",
+  "intro": ["You signed up to follow the My Robot Trader test. This is the first update.", "This week we tested two ideas from trading reels. As always, we wrote the pass mark down before each test ran."],
+  "cards": [
+    {"heading": "1. Buy a rising share when its momentum resets", "tag": "Retired", "body": ["It made money. But buying the same shares on random days made more, so the rule added nothing."]},
+    {"heading": "2. Bet that an “exhausted” move comes back to the day’s average", "tag": "Retired", "body": ["The reel said it wins 83% of the time. In our test it won 26%, and it lost money even before trading costs."]},
+    {"heading": "The count so far", "body": ["Seventeen ideas tested: twelve retired, four studies, and one still in test."]},
+    {"heading": "What’s next", "tag": "28 December", "tag_kind": "green", "body": ["The one rule still standing gets its last check on 28 December. It runs once, on market data it has never seen.", "We’ll email you what it shows, pass or fail."]}
+  ],
+  "button": {"label": "Every idea and why it failed", "url": "https://myrobottrader.com/tested.html"},
+  "signoff": "Amit, My Robot Trader"
+}

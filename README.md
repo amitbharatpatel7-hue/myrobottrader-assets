@@ -21,3 +21,17 @@ The "How we're doing this" page (24 Nov 2026) carries three lines Amit chose, cu
 trade record, no figures. Its counts (seventeen ideas, twelve failed; `how.html` also carries "How a day works" (`day.js`, added 26 Nov 2026): an illustration of the rules drawn step by step, with made-up lines and no money figures, also on the list for the lawyer; the count also appears in the "Why not just download a trading skill?" section of `how.html`, added 25 Nov 2026, which names no other project and is on the list for the lawyer) come from `day-trade-lab/reports/ideas.json`
 and must be changed here when that list changes. The "What we tested" page is the same
 seventeen rows in plain words with no figures; add or move a row here whenever the lab's list changes. "No signals" was left out until a lawyer has looked at it.
+
+## Update emails (3 Dec 2026)
+
+People on the sign-up list get an email when an idea is retired or passes. Nothing sends by itself.
+
+- `ops/updates/<slug>.json` is one update's words; `python3 ops/build_update.py ops/updates/<slug>.json out/` builds the
+  HTML and plain text (black theme, the site's colours). Both carry `{{UNSUB_URL}}`.
+- The built email is stored as a row in `public.trader_issues`. **It can only be sent once `approved_at` is set, and that
+  is set only on Amit's "send".**
+- The `trader-update-send` function (source in `ops/supabase/functions/`) sends an approved issue to everyone who was on
+  the list when it was approved, once each (`public.trader_sends`), from `hello@myrobottrader.com` through Resend.
+- Every email links to `docs/unsubscribe/`, which calls `trader-unsubscribe`; mail apps' one-click unsubscribe uses the
+  same function. The function refuses to send if that page is not live.
+- Database changes: `ops/supabase/2026-12-03-trader-updates-send.sql` (applied 3 Dec 2026, additive).
