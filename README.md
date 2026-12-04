@@ -27,7 +27,7 @@ seventeen rows in plain words with no figures; add or move a row here whenever t
 People on the sign-up list get an email when an idea is retired or passes. Nothing sends by itself.
 
 - `ops/updates/<slug>.json` is one update's words; `python3 ops/build_update.py ops/updates/<slug>.json out/` builds the
-  HTML and plain text (black theme, the site's colours). Both carry `{{UNSUB_URL}}`.
+  HTML and plain text (layout v2 from 4 Dec 2026: big headline figure, "Can I buy it?", bars and tiles, modelled on the My Robot I.S.A. member emails; black theme, the site's colours). `ops/updates/sent/` keeps exactly what went out on 3 Dec (v1 layout); `ops/updates/previews/` holds previews. Both carry `{{UNSUB_URL}}`.
 - The built email is stored as a row in `public.trader_issues`. **It can only be sent once `approved_at` is set, and that
   is set only on Amit's "send".**
 - The `trader-update-send` function (source in `ops/supabase/functions/`) sends an approved issue to everyone who was on

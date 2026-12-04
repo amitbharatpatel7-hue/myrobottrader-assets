@@ -1,15 +1,137 @@
 {
   "slug": "2026-12-03-two-reel-ideas",
   "subject": "We tested two trading ideas from reels. Both failed.",
-  "eyebrow": "Test update · 3 December 2026",
   "title": "Two ideas from reels. Both failed.",
-  "intro": ["You signed up to follow the My Robot Trader test. This is the first update.", "This week we tested two ideas from trading reels. As always, we wrote the pass mark down before each test ran."],
-  "cards": [
-    {"heading": "1. Buy a rising share when its momentum resets", "tag": "Retired", "body": ["It made money. But buying the same shares on random days made more, so the rule added nothing."]},
-    {"heading": "2. Bet that an “exhausted” move comes back to the day’s average", "tag": "Retired", "body": ["The reel said it wins 83% of the time. In our test it won 26%, and it lost money even before trading costs."]},
-    {"heading": "The count so far", "body": ["Seventeen ideas tested: twelve retired, four studies, and one still in test."]},
-    {"heading": "What’s next", "tag": "28 December", "tag_kind": "green", "body": ["The one rule still standing gets its last check on 28 December. It runs once, on market data it has never seen.", "We’ll email you what it shows, pass or fail."]}
+  "hero": {
+    "eyebrow": "Thursday 3 December",
+    "kicker": "Two ideas from trading reels",
+    "figure": "0 of 2 passed",
+    "figure_color": "pink",
+    "line": "Both retired · the rules held",
+    "insets": [
+      {
+        "label": "Ideas tested",
+        "value": "17"
+      },
+      {
+        "label": "Still standing",
+        "value": "1",
+        "green": true
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "card",
+      "heading": "Can I buy it?",
+      "tag": "Not yet",
+      "text": [
+        "No. Nothing is for sale while we test. This is just the record, wins and losses."
+      ]
+    },
+    {
+      "type": "bars",
+      "heading": "The reel vs our test",
+      "tag": "Idea 2",
+      "bars": [
+        {
+          "label": "The reel said it wins",
+          "pct": 83,
+          "kind": "claim",
+          "note": "What the reel claimed for the “exhausted move” trade."
+        },
+        {
+          "label": "In our test it won",
+          "pct": 26,
+          "kind": "ours",
+          "note": "And it lost money even before trading costs."
+        }
+      ]
+    },
+    {
+      "type": "ideas",
+      "heading": "What we tested this week",
+      "items": [
+        {
+          "name": "Buy a rising share when its momentum resets",
+          "verdict": "Retired",
+          "why": "It made money, but buying the same shares on random days made more."
+        },
+        {
+          "name": "Fade an “exhausted” move back to the day’s average",
+          "verdict": "Retired",
+          "why": "Won 26% of trades against the 83% claimed. Lost before costs."
+        }
+      ]
+    },
+    {
+      "type": "button"
+    },
+    {
+      "type": "road",
+      "heading": "The road to a decision",
+      "tag": "Next: 28 Dec",
+      "stops": [
+        {
+          "when": "20 Oct",
+          "what": "Practice money starts",
+          "state": "done"
+        },
+        {
+          "when": "1 Dec",
+          "what": "Six weeks done",
+          "state": "done"
+        },
+        {
+          "when": "28 Dec",
+          "what": "Final test, run once",
+          "state": "next"
+        },
+        {
+          "when": "4 Jan",
+          "what": "Go or no go",
+          "state": "later"
+        }
+      ],
+      "text": [
+        "The one rule still standing gets its last check on 28 December, on market data it has never seen. We’ll email you the result, pass or fail."
+      ]
+    },
+    {
+      "type": "score",
+      "heading": "The scoreboard",
+      "parts": [
+        {
+          "label": "retired",
+          "n": 12,
+          "kind": "retired"
+        },
+        {
+          "label": "studies",
+          "n": 4,
+          "kind": "study"
+        },
+        {
+          "label": "in test",
+          "n": 1,
+          "kind": "test"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Most trading ideas you see online sound great. Testing them properly is the only way to know. So far, twelve didn’t survive.",
+      "by": "Amit, My Robot Trader"
+    }
   ],
-  "button": {"label": "Every idea and why it failed", "url": "https://myrobottrader.com/tested.html"},
-  "signoff": "Amit, My Robot Trader"
+  "buttons": [
+    {
+      "label": "Every idea and why it failed",
+      "url": "https://myrobottrader.com/tested.html"
+    },
+    {
+      "label": "How we test",
+      "url": "https://myrobottrader.com/how.html"
+    }
+  ]
 }

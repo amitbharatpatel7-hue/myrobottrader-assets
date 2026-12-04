@@ -1,0 +1,41 @@
+TWO IDEAS FROM REELS. BOTH FAILED.
+
+Thursday 3 December · Two ideas from trading reels
+0 of 2 passed
+Both retired · the rules held
+Ideas tested: 17
+Still standing: 1
+
+CAN I BUY IT? [Not yet]
+No. Nothing is for sale while we test. This is just the record, wins and losses.
+
+THE REEL VS OUR TEST [Idea 2]
+The reel said it wins: 83%. What the reel claimed for the “exhausted move” trade.
+In our test it won: 26%. And it lost money even before trading costs.
+
+WHAT WE TESTED THIS WEEK
+1. Buy a rising share when its momentum resets [Retired]: It made money, but buying the same shares on random days made more.
+2. Fade an “exhausted” move back to the day’s average [Retired]: Won 26% of trades against the 83% claimed. Lost before costs.
+
+THE ROAD TO A DECISION [Next: 28 Dec]
+Done, 20 Oct: Practice money starts
+Done, 1 Dec: Six weeks done
+Next, 28 Dec: Final test, run once
+Later, 4 Jan: Go or no go
+The one rule still standing gets its last check on 28 December, on market data it has never seen. We’ll email you the result, pass or fail.
+
+THE SCOREBOARD
+12 retired, 4 studies, 1 in test
+
+"Most trading ideas you see online sound great. Testing them properly is the only way to know. So far, twelve didn’t survive."
+Amit, My Robot Trader
+
+Every idea and why it failed: https://myrobottrader.com/tested.html
+How we test: https://myrobottrader.com/how.html
+
+Not financial advice. This is education about building and testing software. My Robot Trader is in testing on practice money and isn't for sale. Day trading is high risk and you can lose money quickly. What a system did in a test, ours included, says nothing about what it will do next.
+
+You're getting this because you signed up for updates at myrobottrader.com.
+Unsubscribe: {{UNSUB_URL}}
+
+My Robot Trader is a trading name of Night Shift Labs Ltd, registered in England and Wales, company number 17591971. hello@myrobottrader.com
